@@ -1,6 +1,6 @@
 # 🚀 LLM Command Executor with Ollama
 
-This project is a **natural language to terminal command executor** powered by **Ollama (LLaMA 3)**. You can type natural requests in plain English, and the assistant will:
+This project is a **natural language to terminal command executor** powered by Open Source LLM model ran locally like **Ollama (LLaMA 3)**. You can type natural requests in plain English, and the assistant will:
 
 1. Convert your request into valid **cmd / PowerShell / bash** commands depending on your OS.
 2. Execute the commands.
@@ -34,7 +34,7 @@ llama3-shell-agent/
 Install the required libraries:
 
 ```bash
-pip install requests
+pip install -r requirements.txt
 ```
 
 ---
@@ -98,6 +98,8 @@ You can now type natural language requests. Type 'exit' to quit.
 --------------------------
 Windows IP Configuration
 ...
+
+Feedback about the IP address and connection establishment
 --------------------------
 ```
 
@@ -122,8 +124,8 @@ Windows IP Configuration
 ## 🤝 Contributing
 
 Feel free to fork, improve, and submit PRs! 
-
 Reach at anguraj636927@gmail.com for queries
+
 ---
 
 ## 📜 License
